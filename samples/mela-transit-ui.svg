@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-label="Mela Transit mobile app sample screen">
+  <defs>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    <linearGradient id="weeyala" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e3a8a"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="390" height="844" fill="#f8fafc"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="390" height="86" fill="#ffffff"/>
+  <line x1="0" y1="86" x2="390" y2="86" stroke="#e2e8f0"/>
+  <text x="18" y="34" font-family="system-ui, sans-serif" font-size="19" font-weight="700" fill="#1d4ed8">Mela Transit</text>
+  <text x="18" y="56" font-family="system-ui, sans-serif" font-size="10.5" fill="#64748b">Find your way by landmark, not by timetable.</text>
+  <g font-family="system-ui, sans-serif" font-size="10" font-weight="700">
+    <rect x="286" y="16" width="42" height="24" rx="8" fill="#1d4ed8"/>
+    <text x="307" y="32" text-anchor="middle" fill="#ffffff">EN</text>
+    <rect x="332" y="16" width="42" height="24" rx="8" fill="#f1f5f9"/>
+    <text x="353" y="32" text-anchor="middle" fill="#475569">አማ</text>
+  </g>
+  <circle cx="330" cy="70" r="3.5" fill="#10b981"/>
+  <text x="340" y="74" font-family="system-ui, sans-serif" font-size="10" fill="#64748b">Online</text>
+
+  <!-- Search card -->
+  <rect x="16" y="100" width="358" height="222" rx="16" fill="#ffffff" stroke="#e2e8f0" filter="url(#shadow)"/>
+  <text x="32" y="128" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Plan a trip</text>
+  <button x="292" y="112" width="68" height="24" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="326" y="129" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#475569">📍 My location</text>
+
+  <text x="32" y="156" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#64748b">START LANDMARK</text>
+  <rect x="32" y="162" width="326" height="38" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="186" font-family="system-ui, sans-serif" font-size="13" fill="#0f172a">Bole Medhanialem</text>
+
+  <g>
+    <line x1="195" y1="207" x2="195" y2="223" stroke="#cbd5e1"/>
+    <rect x="166" y="207" width="58" height="20" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="195" y="221" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#64748b">⇅ Swap</text>
+  </g>
+
+  <text x="32" y="243" font-family="system-ui, sans-serif" font-size="9" font-weight="700" fill="#64748b">DESTINATION</text>
+  <rect x="32" y="249" width="326" height="38" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="44" y="273" font-family="system-ui, sans-serif" font-size="13" fill="#0f172a">Piassa (Giorgis)</text>
+
+  <rect x="32" y="296" width="326" height="14" rx="7" fill="#eff6ff"/>
+  <text x="195" y="306" text-anchor="middle" font-family="system-ui, sans-serif" font-size="8.5" fill="#1d4ed8">Type a landmark, roundabout or tera</text>
+
+  <!-- Route options heading -->
+  <text x="16" y="350" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Route options</text>
+
+  <!-- Fastest card -->
+  <rect x="16" y="360" width="358" height="146" rx="16" fill="#ffffff" stroke="#93c5fd" stroke-width="2" filter="url(#shadow)"/>
+  <rect x="30" y="374" width="56" height="20" rx="10" fill="#d1fae5"/>
+  <text x="58" y="388" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#047857">Fastest</text>
+
+  <text x="68" y="405" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#0f172a">36</text>
+  <text x="68" y="419" font-family="system-ui, sans-serif" font-size="9" fill="#64748b">min</text>
+  <text x="168" y="405" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#0f172a">30</text>
+  <text x="168" y="419" font-family="system-ui, sans-serif" font-size="9" fill="#64748b">ETB</text>
+  <text x="268" y="405" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#0f172a">1</text>
+  <text x="268" y="419" font-family="system-ui, sans-serif" font-size="9" fill="#64748b">transfer</text>
+
+  <text x="30" y="447" font-family="system-ui, sans-serif" font-size="10.5" fill="#475569">Walk 3 min → minibus to Mexico → minibus to Piassa</text>
+  <text x="30" y="466" font-family="system-ui, sans-serif" font-size="10" fill="#1d4ed8">Stand in front of Edna Mall; call “Mexico, Mexico”.</text>
+  <rect x="30" y="478" width="330" height="18" rx="9" fill="#1d4ed8"/>
+  <text x="195" y="491" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#ffffff">View steps</text>
+
+  <!-- Cheapest card -->
+  <rect x="16" y="518" width="358" height="132" rx="16" fill="#ffffff" stroke="#e2e8f0" filter="url(#shadow)"/>
+  <rect x="30" y="532" width="60" height="20" rx="10" fill="#fef3c7"/>
+  <text x="60" y="546" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#92400e">Cheapest</text>
+  <rect x="94" y="532" width="104" height="20" rx="10" fill="#ede9fe"/>
+  <text x="146" y="546" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" fill="#6d28d9">Fewest transfers</text>
+
+  <text x="68" y="577" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#0f172a">58</text>
+  <text x="68" y="591" font-family="system-ui, sans-serif" font-size="9" fill="#64748b">min</text>
+  <text x="168" y="577" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#0f172a">10</text>
+  <text x="168" y="591" font-family="system-ui, sans-serif" font-size="9" fill="#64748b">ETB</text>
+  <text x="268" y="577" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#0f172a">0</text>
+  <text x="268" y="591" font-family="system-ui, sans-serif" font-size="9" fill="#64748b">transfers</text>
+  <text x="30" y="615" font-family="system-ui, sans-serif" font-size="10.5" fill="#475569">Sheger Bus #42 direct from Bole Medhanialem.</text>
+
+  <!-- Weeyala card -->
+  <rect x="16" y="662" width="358" height="146" rx="16" fill="url(#weeyala)" filter="url(#shadow)"/>
+  <text x="32" y="686" font-family="system-ui, sans-serif" font-size="9.5" font-weight="700" letter-spacing="1" fill="#bfdbfe">WEEYALA CARD</text>
+  <circle cx="348" cy="682" r="13" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="348" y="687" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#ffffff">🔊</text>
+  <text x="195" y="737" text-anchor="middle" font-family="Noto Sans Ethiopic, sans-serif" font-size="42" font-weight="700" fill="#ffffff">ፒያሳ</text>
+  <text x="195" y="765" text-anchor="middle" font-family="Noto Sans Ethiopic, sans-serif" font-size="12" fill="#dbeafe">ተናገሩ / አሳዩ፡ ፒያሳ፣ ፒያሳ</text>
+  <text x="195" y="790" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#bfdbfe">Show this to the conductor or driver.</text>
+
+  <text x="195" y="832" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9" fill="#94a3b8">Community reports expire after 45 minutes · Anonymous by design</text>
+</svg>

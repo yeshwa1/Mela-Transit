@@ -1,0 +1,18 @@
+{
+  "name": "Mela Transit — Addis Ababa Route Finder",
+  "short_name": "Mela Transit",
+  "description": "Landmark-based transit routing for Addis Ababa. Bilingual and offline-ready.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
